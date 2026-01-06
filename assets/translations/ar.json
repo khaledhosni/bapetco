@@ -1,0 +1,22 @@
+{
+  "app_name": "عرض المنتجات",
+  "products": "المنتجات",
+  "add_product": "إضافة منتج",
+  "edit_product": "تعديل منتج",
+  "product_details": "تفاصيل المنتج",
+  "name": "الاسم",
+  "price": "السعر",
+  "description": "الوصف",
+  "rating": "التقييم",
+  "category": "الفئة",
+  "available": "متوفر",
+  "quantity": "الكمية",
+  "photo": "رابط الصورة",
+  "save": "حفظ",
+  "delete": "حذف",
+  "confirm_delete": "هل أنت متأكد من حذف هذا المنتج؟",
+  "cancel": "إلغاء",
+  "ok": "حسناً",
+  "loading": "جاري التحميل...",
+  "no_products": "لا توجد منتجات"
+}

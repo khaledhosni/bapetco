@@ -1,0 +1,22 @@
+{
+  "app_name": "Product Demo",
+  "products": "Products",
+  "add_product": "Add Product",
+  "edit_product": "Edit Product",
+  "product_details": "Product Details",
+  "name": "Name",
+  "price": "Price",
+  "description": "Description",
+  "rating": "Rating",
+  "category": "Category",
+  "available": "Available",
+  "quantity": "Quantity",
+  "photo": "Photo URL",
+  "save": "Save",
+  "delete": "Delete",
+  "confirm_delete": "Are you sure you want to delete this product?",
+  "cancel": "Cancel",
+  "ok": "OK",
+  "loading": "Loading...",
+  "no_products": "No products found"
+}
